@@ -2,11 +2,11 @@
   "format": 1,
   "updates": {
     "microg": {
-      "version": "20261212-1256",
-      "build": "1797088026",
-      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261212-1256-microg.tar",
-      "size": 2100469760,
-      "sha256": "55d2b08ef6f98c879b844eb7fb020a2d4086e337fb5976b3e19dd8b8cca1bd5f"
+      "version": "20261212-2023",
+      "build": "1797120274",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261212-2023-microg.tar",
+      "size": 2100428800,
+      "sha256": "4fe9754b8bbf9bf9357b240de8eb94a1b1091fb14a62aa9ca857185375c6ea52"
     },
     "gapps": {
       "version": "20261212-1256",
