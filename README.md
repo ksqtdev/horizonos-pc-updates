@@ -35,6 +35,10 @@ same screen.
 
 ## Changelog
 
+### 20261212-2227
+
+- **Login screen**: after you sign in with a PIN, password or pattern, the lock screen no longer asks for it a second time when your account uses another taskbar layout.
+
 ### 20261212-2023
 
 - **Screen reader, Google apps edition**: Ctrl+Alt+Z starts TalkBack on the login screen and on a PIN lock screen.
