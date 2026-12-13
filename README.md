@@ -35,6 +35,11 @@ same screen.
 
 ## Changelog
 
+### 20261213-1736 (microG edition)
+
+- Everything in 20261213-1504, plus:
+- **Screen reader, microG edition**: eSpeak NG speaks on the login screen, also on a PC updated from an older version.
+
 ### 20261213-1504
 
 - **Taskbar**: opening Task Manager or Taskbar settings from the right-click menu no longer leaves the screen ignoring clicks (#318, #313). Apps that are open but not pinned show their window preview on hover, with the arrow pointing at the icon (#315, #320). Auto hide works next to the dock.
