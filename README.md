@@ -35,6 +35,24 @@ same screen.
 
 ## Changelog
 
+### 20261213-1504
+
+- **Taskbar**: opening Task Manager or Taskbar settings from the right-click menu no longer leaves the screen ignoring clicks (#318, #313). Apps that are open but not pinned show their window preview on hover, with the arrow pointing at the icon (#315, #320). Auto hide works next to the dock.
+- **New taskbar options**: separate notification and quick settings panels, floating bar on or off, and a floating bar that attaches to the edge while a window is maximized (#315).
+- **Full screen**: full screen from the window menu or F11 keeps the window in its desktop, hides the bars, brings the title bar back at the top edge and keeps the app in the taskbar (#315, #313).
+- **Windows and desktops**: Alt+F4 closes the focused window. Drag a window onto another desktop in Overview. The Overview buttons no longer overlap a window on small screens. In the app drawer, a mouse drag moves apps into folders (#315).
+- **Notifications and menus**: the close button of a pop-up notification no longer covers the expand button, the Switch user icon matches the other power icons, and the two-bar calendar opens under the bar (#315).
+- **Login screen**: new Settings > System > Login screen page to hide Guest and Add user, pick a default user and go straight to its sign in (#313).
+- **Linux apps**: closing a window asks the app first, so it can offer to save; a hung app gets a "not responding" dialog. Games that switch to full screen get it. Flatpak installs and runs apps without sudo. The Terminal has back buttons on its pages (#315).
+- **Web apps**: "Install app" in Chromium installs the site as an app with its own icon and window.
+- **Sound**: the built-in microphone works on AMD laptops with a separate microphone card (#303), and a headset microphone on the 3.5 mm jack is used when plugged in (#292).
+- **Play Store**: updates install on a data folder install whose partition lacks fs-verity (#311). Phone profiles now apply to the apps they mark (#229).
+- **Displays**: "Use only the external display" turns the built-in screen off and moves the bars to the monitor, and a Steam Deck's own screen is no longer listed as external (#283). External monitors on Intel plus NVIDIA laptops no longer lag.
+- **Video**: AV1 videos no longer crash the video decoder in Chrome (#296).
+- **Sleep**: the ELAN touchpad of the ASUS E402NA works after sleep without a reset (#301), and the sleep mode setting applies at once.
+- **ISO**: boots from Ventoy again.
+- **Security**: a lock by the screensaver can no longer be skipped by a restart of the system interface.
+
 ### 20261212-2227
 
 - **Login screen**: after you sign in with a PIN, password or pattern, the lock screen no longer asks for it a second time when your account uses another taskbar layout.
