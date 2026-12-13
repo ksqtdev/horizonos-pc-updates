@@ -35,6 +35,15 @@ same screen.
 
 ## Changelog
 
+### 20261212-2023
+
+- **Screen reader, Google apps edition**: Ctrl+Alt+Z starts TalkBack on the login screen and on a PIN lock screen.
+- **HDMI and DisplayPort sound**: sound reaches the monitor (#283). It shipped as a patch for 1256 and is now built in.
+- **AMD**: a display that dropped out with DMUB timeouts, or failed link training with a pen display, stays up (#300). It shipped as a patch for 1256 and is now built in.
+- **ASUS E402NA**: the ELAN touchpad works after sleep (#301).
+- **Steam Deck**: the built-in accelerometer and gyroscope work, so the screen rotates and games can use motion (#283). A USB or Bluetooth gamepad no longer becomes the PC's rotation sensor.
+- **Taskbar**: a new right-click menu in light and dark, Taskbar settings opens the Taskbar page, and the navigation buttons hide in gesture mode (#285).
+
 ### 20261212-1256
 
 - **Login screen**: a new design with a PIN or a pattern on the panel, the lock screen wallpaper and an optional shuffled PIN pad. The screen reader on the login screen uses Backtalk.
