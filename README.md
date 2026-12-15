@@ -35,6 +35,46 @@ same screen.
 
 ## Changelog
 
+### 20261215-1116
+
+- **Media controls on the bar**: hovering the media chip slides in previous, play or pause, and next. A click on the title still opens the player.
+- **Panels**: the clipboard history, the calendar and the media player drop from the top bar with two bars and rise from the bottom bar with one, all with the same motion. The Start menu rises from the taskbar. Closing the clipboard no longer flashes the bars (#346).
+- **Taskbar**: the button that hides the taskbar no longer sends you to the lock screen (#298).
+- **Overview**: swipe a window up to close it, or right-click, long-press or press Shift+F10 on it to get App info, Screenshot and Close. A window can be dragged with the mouse (#357).
+- **Bubbles**: long-press an app in the launcher to open it as a bubble (#357).
+- **Live updates**: the arrow on a live update expands it instead of opening the app, and the card follows the app's updates (#357).
+- **System updates**: a What's new button shows the changes before you update (#364).
+- **Installer**: makes a boot partition on MBR disks too, and shows free space on a disk as a tile you can install into. A folder install now checks for the space the unpacked system really needs (#361).
+- **Virtual machines**: Proxmox's Standard VGA and VirtIO-GPU without 3D show the desktop (#358).
+- **NVIDIA on nouveau**: texture clears no longer hang the GPU, and a lost GPU channel no longer crashes SurfaceFlinger with a jump back to the login screen (#340).
+- **Intel and AMD laptops**: Vulkan runs on the GPU that drives the built-in screen, so Vulkan apps no longer show stripes (#233).
+- **USB DACs**: with bit-perfect on, the volume keys set the DAC's own volume, so the signal stays untouched and the level still goes down. Hardware volume controls follow the dB scale (#355).
+- **Sound**:
+  - The ASUS T100TA and other Bay Trail PCs with an RT5640 codec play through the speakers and the headphone jack (#350).
+  - On sound cards with front and rear mic jacks, the mic you plugged in last is used, based on a patch by WANID01 (#342).
+- **Touchpad**: the Surface Pro 7+ Bluetooth Type Cover touchpad works (#354).
+- **Linux apps**: the mouse keeps moving after a game captures the pointer, such as Roblox in Sober (#353).
+- **Sleep**:
+  - A PC on AC power no longer wakes up seconds after going to sleep (#323).
+  - Diagnostics > Logs has a Sleep trace switch. If the PC hangs in sleep, the next start names the device it stopped at (#326).
+- **Wi-Fi**:
+  - A new Wi-Fi power saving switch in Network preferences, on by default. Turn it off for game streaming (#325).
+  - Wi-Fi no longer keeps waking a sleeping PC when it can't scan with the screen off (#351).
+- **Battery**:
+  - NVMe power saving stays on on battery, except on the one Samsung SSD that needed it off.
+  - AMD panels save power on battery (ABM).
+  - The built-in screen uses overlay planes when it is the only display, so open windows cost less to draw.
+  - The camera no longer copies each frame through the GPU.
+  - AMD screens with variable refresh can switch to video rates without a blank.
+  - The Diagnostics app updates its numbers less often (#351).
+- **Hard disks**: the system image is read with direct I/O, and on a spinning disk the login screen's apps wait for you to sign in, so the first minutes after boot are less slow (#229).
+- **Chromium apps**: Chrome's sandbox can use Landlock (#229).
+- **Key mapper**: aim responds to small moves right away, and the mouse comes back after a match even if the key mapper stopped while aiming (PcKeyMapper #2, #3).
+- **Diagnostics**:
+  - Logs include a power report, a display report and the ACPI tables.
+  - Volumes are no longer hidden as locations, and addresses from the geocoder are hidden.
+- **Languages**: Russian in the installer and Diagnostics, thanks to abdurrohmanc1k-usm.
+
 ### 20261214-1847
 
 - **Media player**: a new player opens from the bar's media chip and sits in the notification shade. It takes its colors from the album art, has dots to switch between apps that play, a wavy progress line, the output in use and the next items of the queue. The chip is now a small pill with a moving equalizer and the title. Quick settings no longer repeat the player.
