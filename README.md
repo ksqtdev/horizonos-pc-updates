@@ -35,6 +35,28 @@ same screen.
 
 ## Changelog
 
+### 20261214-1847
+
+- **Media player**: a new player opens from the bar's media chip and sits in the notification shade. It takes its colors from the album art, has dots to switch between apps that play, a wavy progress line, the output in use and the next items of the queue. The chip is now a small pill with a moving equalizer and the title. Quick settings no longer repeat the player.
+- **Status bar icons**: a new icon set for Wi-Fi (5 levels), VPN, battery and the other status icons.
+- **Taskbar**: optional button to hide the taskbar, next to Back, Home and Overview (#298). Separate auto hide switches for the taskbar and the top bar (#313). The bar no longer crashes after a monitor is unplugged with auto hide on (#337). The Start button keeps its space from the screen edge in the classic layout. The right-click menu opens just above the bar, the Start menu opens without a flash, and its search box stays round (#346). No faint strip behind the taskbar in Overview (#205). Taskbar sizes are now named Small, Medium and Large.
+- **Start search**: one Enter opens the top result, and Settings pages and your files show up under the apps (#348).
+- **Keyboard**: Win+V opens the clipboard history, Win+A opens quick settings, and the Copilot key opens the assistant (or the list to pick one) instead of turning the touchpad off (#345, #347).
+- **Glass**: the calendar and the clipboard panel are frosted like the other panels when Transparency and blur is on.
+- **USB sound**: a USB DAC that only plays is no longer reconnected at boot. With bit-perfect on, the volume keys no longer change the signal, and 24-bit audio stays bit-perfect (#317). A USB DAC stays connected next to USB microphones, the microphone follows a KVM switch, and a remote's microphone ranks below a real one (#335).
+- **Speakers**: the speaker amplifier gets the real volume on HDA sound cards, such as the Huawei HZ-W19 (#322). Sound on Bay Trail and Cherry Trail tablets with the Intel DSP, such as the Chuwi Hi12 (#328). Speaker and levels on the MobileDemand Flex10A (#294).
+- **Display**: pick the refresh rate in Settings > Display (#317). Auto rotation works on PCs with an accelerometer (#273), and the built-in screen has its manual rotation option again (#341). NVIDIA cards on nouveau no longer freeze the screen on monitors such as 1680x1050 (#340).
+- **Huawei HZ-W19**: volume buttons work, Wi-Fi that did not come up at boot gets a second try (any PCI device), and the Bluetooth firmware is downloaded on the PC (#322).
+- **MobileDemand Flex10A**: the dock keyboard no longer falls asleep, and the touchscreen works with its firmware downloaded on the PC (#294).
+- **Sleep**: a PC put to sleep with the lid or the power button goes into deep idle at once, and Android can read why the PC woke up (#323, #326). Apollo Lake: in Default mode the power limit goes back to the firmware's value on battery (#304).
+- **MacBook**: the Wi-Fi of a MacBook Air scans only the channels Android asks for, so games and streams no longer lag every few minutes (#325). The FaceTime HD camera logs each sleep and wake, and a stuck device during sleep is named in the next boot's log (#326).
+- **AMD**: no more boot loop on CPUs with a faulty RDRAND, such as the Athlon 3150U.
+- **Files**: phones and cameras on USB (MTP and PTP) are listed under Devices, and the USB notification opens for the user who sees it (#344).
+- **Diagnostics**: logs now include alarms, wake locks and wake reasons, and hide the Wi-Fi network name (#323, #338). Google apps edition: a button in Diagnostics > Google certification clears the Google data and asks for a new ID (#331).
+- **Screen reader**: eSpeak voices reach every user without opening any window.
+- **Root**: PcRoot ignores overlays and no longer passes root to a reinstalled app (#329).
+- **Key mapper**: separate X and Y sensitivity (#324), repeat fire, key labels over the game, scroll, drag, pinch and free look, up to 8 layouts per game, gamepads, and MOBA style skills.
+
 ### 20261213-1828 (microG edition)
 
 - The same changes as 20261213-1504, for the microG edition.
