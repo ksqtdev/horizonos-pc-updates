@@ -35,6 +35,20 @@ same screen.
 
 ## Changelog
 
+### 20261215-1639
+
+- **Start**: Linux apps keep their own icons and names in Start and in All apps (#368). The Start menu opens smoothly with blur (#370).
+- **Top bar**: the keyboard language shows on the bar again, with its language code (#369). The calendar closes without leaving a blur behind, and in two-bar mode it drops from under the bar like the other panels (#346, #370). The clock gets a rounded highlight on hover (#370).
+- **Taskbar**: choose how many pinned apps fit before the rest go into a folder: 10, 15, 20 or Automatic (#357).
+- **Files**: on a touchscreen, a long press selects with checkboxes, dragging after it selects several items, and selected files can be dragged into other apps (#357).
+- **CapivaConnect**: on by default. Turning it off in Settings keeps it off.
+- **Wi-Fi**: Broadcom cards that need b43 firmware, such as the BCM43228, download it on the PC the first time it's online on a network that isn't metered (#367).
+- **MobileDemand Flex10A**: the screen starts in landscape and touch follows the rotation (#294).
+- **USB DACs**: a DAC connected at a cold boot plays without replugging (#317).
+- **Sleep**: with Sleep trace on, the PC still goes to sleep (#326).
+- **Key mapper**: aim keeps the virtual finger down and follows the mouse past the screen edges, as in emulators (PcKeyMapper #2).
+- **AMD laptops**: overlay planes on the built-in screen are off again, which stops the resets some AMD laptops had in 20261215-1116 (#351).
+
 ### 20261215-1116
 
 - **Media controls on the bar**: hovering the media chip slides in previous, play or pause, and next. A click on the title still opens the player.
