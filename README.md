@@ -35,6 +35,26 @@ same screen.
 
 ## Changelog
 
+### 20261217-0910
+
+- **Install ISO**: lineage-pc-combined-20261217-0910.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons. PCs with the Google apps edition get this update with the add-on in the same step.
+- **Virtual machines**: installs and starts on Proxmox and VMware disks behind virtio-scsi or VMware's SCSI controllers (#358).
+- **Touchscreen**: Settings > System > Touchscreen turns off the built-in touchscreen, for a screen that reacts to touches you did not make. It stays off after sleep and restart (#400).
+- **Touchpad**:
+  - It can turn off while a mouse is connected (#357).
+  - A three-finger swipe sideways switches desks. Touchpad settings can set it back to Back (#351).
+- **Desks**: "Move to new desk" in the window menu, and "Open in new desk" in an app's menu on the taskbar (#351).
+- **Users**: someone added on the login screen or in Settings > Users gets the PC setup on their first start.
+- **Linux apps**: the window's close button and Alt+F4 close the app again (#399).
+- **Key Mapper**:
+  - The aim fires and frees the mouse like BlueStacks: set a fire point, hold the fire button while aiming, and press X to free the mouse (#2).
+  - Clicks outside the game (taskbar, Start, other windows) stay mouse clicks (#383).
+- **Apps not responding**: the "isn't responding" dialog no longer comes back after the app was closed (#229).
+- **NVIDIA**: laptops with an NVIDIA GPU that has no display outputs no longer hang at start (#357).
+- **AMD**: the pointer has no artifacts on older AMD GPUs (Radeon R5 and others with a DCE 8 display engine) (#279).
+- **Vulkan**: Intel (Haswell and Broadwell) and AMD report Vulkan 1.2 and 1.3 instead of 1.1.
+- **Intel**: holding the power button works on PCs whose power button goes through Intel HID (#405).
+
 ### 20261216-1607
 
 - **Google apps as an add-on**: the install ISO is now a single combined image, lineage-pc-combined-20261216-1607.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons. The add-on brings Play services, the Play Store, Chrome and the Google apps, the same set as the Google apps edition.
