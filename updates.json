@@ -53,15 +53,15 @@
       "title": "Google apps",
       "description": {
         "en": "Google Play services, the Play Store, Chrome and the other Google apps of the Google apps edition. Replaces microG and includes the Chrome add-on. Restart to finish.",
-        "pt": "Servi\u00e7os do Google Play, a Play Store, o Chrome e os outros apps do Google da edi\u00e7\u00e3o com os apps do Google. Substitui o microG e inclui o add-on do Chrome. Reinicie para concluir."
+        "pt": "Serviços do Google Play, a Play Store, o Chrome e os outros apps do Google da edição com os apps do Google. Substitui o microG e inclui o add-on do Chrome. Reinicie para concluir."
       },
-      "version": "20261217-0910",
-      "url": "https://download.capivapp.com.br/addon/google-apps-20261217-0910-1797520797.zip",
+      "version": "20261217-1600",
+      "url": "https://download.capivapp.com.br/addon/google-apps-20261217-1600-1797539819.zip",
       "size": 1220088591,
-      "sha256": "1e95f163a6f9a7ba120f6ddf37a4c88a6e242eeae3f546d224ce731ec8222874",
+      "sha256": "170329298f922a0623d8c3786b9aae28805d0107feea6fe481a43c297ef10196",
       "android": 17,
       "arch": "x86_64",
-      "build": "1797520797",
+      "build": "1797539819",
       "flavors": [
         "microg"
       ]
