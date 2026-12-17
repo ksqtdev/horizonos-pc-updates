@@ -2,11 +2,11 @@
   "format": 1,
   "updates": {
     "microg": {
-      "version": "20261215-1639",
-      "build": "1797369844",
-      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261215-1639-microg.tar",
-      "size": 2109224960,
-      "sha256": "112ee551ad0d2fabf7f34fa20ef177460cf15ca30e30e726002cbb0ffb06eb2f"
+      "version": "20261216-1607",
+      "build": "1797460284",
+      "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261216-1607-microg.tar",
+      "size": 2135787520,
+      "sha256": "6a639665a77e7684ee4f81c261567e9a057733aeab194310ef0afd9c60380d2f"
     },
     "gapps": {
       "version": "20261215-1639",
@@ -53,7 +53,7 @@
       "title": "Google apps",
       "description": {
         "en": "Google Play services, the Play Store, Chrome and the other Google apps of the Google apps edition. Replaces microG and includes the Chrome add-on. Restart to finish.",
-        "pt": "Serviços do Google Play, a Play Store, o Chrome e os outros apps do Google da edição com os apps do Google. Substitui o microG e inclui o add-on do Chrome. Reinicie para concluir."
+        "pt": "Servi\u00e7os do Google Play, a Play Store, o Chrome e os outros apps do Google da edi\u00e7\u00e3o com os apps do Google. Substitui o microG e inclui o add-on do Chrome. Reinicie para concluir."
       },
       "version": "20090101",
       "url": "https://download.capivapp.com.br/addon/google-apps-20090101-1797460284.zip",
@@ -66,5 +66,16 @@
         "microg"
       ]
     }
-  ]
+  ],
+  "system": {
+    "version": "20261216-1607",
+    "build": "1797460284",
+    "url": "https://download.capivapp.com.br/OTA/lineage-pc-update-20261216-1607-microg.tar",
+    "size": 2135787520,
+    "sha256": "6a639665a77e7684ee4f81c261567e9a057733aeab194310ef0afd9c60380d2f",
+    "flavor": "microg",
+    "requires": {
+      "gapps": "google-apps"
+    }
+  }
 }
