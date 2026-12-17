@@ -35,6 +35,23 @@ same screen.
 
 ## Changelog
 
+### 20261217-1600
+
+- **Install ISO**: lineage-pc-combined-20261217-1600.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Google apps add-on**: the Play Store and Google's Clock no longer close on PCs that were already in use before the add-on was installed (#409).
+- **Install**: installs on a FAT32, exFAT or NTFS partition work (#410).
+- **Bluetooth**: the bars show the battery of connected Bluetooth mice, keyboards and headsets (#357).
+- **Keyboard**: the language chip in the bar shows right after signing in, without a restart (#369).
+- **Settings**:
+  - Power opens again.
+  - Internet lists every Ethernet port with its real state and name, in order, and each one has its own IP settings.
+- **Memory**: a custom zram size in Settings is now applied (#326).
+- **Sleep**: PCs whose NVMe disk is slow to suspend no longer stay frozen at sleep (#351).
+- **NVIDIA**: older NVIDIA GPUs (Kepler) using nouveau recover from a GPU hang instead of restarting the session (#340).
+- **Wi-Fi**: the first Mobile Demand Flex10 tablet gets Wi-Fi (#407).
+- **ARM apps**: apps that use TensorFlow Lite or LiteRT, such as TikTok, no longer close a few seconds after start (#402).
+- **Terminal**: Simplified Chinese translation (thanks, zeroxsama).
+
 ### 20261217-0910
 
 - **Install ISO**: lineage-pc-combined-20261217-0910.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons. PCs with the Google apps edition get this update with the add-on in the same step.
