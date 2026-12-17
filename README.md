@@ -35,6 +35,50 @@ same screen.
 
 ## Changelog
 
+### 20261216-1607
+
+- **Google apps as an add-on**: the install ISO is now a single combined image, lineage-pc-combined-20261216-1607.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons. The add-on brings Play services, the Play Store, Chrome and the Google apps, the same set as the Google apps edition.
+- **One update for everyone from now on**: this is the last update built in two editions. From the next one, PCs with the Google apps edition get the same update as everyone else, with the Google apps add-on installed in the same step, so nothing changes for you. Older versions first update to this one and then continue.
+- **Version**: Settings > About and System updates show the full version with date and time, for example 20261216-1607.
+- **Latest ISO link**: the newest install ISO is always at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso.
+- **Files**:
+  - Google Drive, OneDrive, Dropbox and Nextcloud in the Network section. Each one has steps on screen to connect it, and you sign in through the browser.
+  - Keep a cloud folder offline, synced on Wi-Fi, with both copies kept when a file changed on both sides.
+  - Cloud folders show in other apps' file pickers.
+  - Network shares (SMB, NFS, SFTP, FTP, WebDAV) stay connected for every user, not only the first one. `DOMAIN\user` and `\\server\share` work as typed (#388).
+- **Fans**: Settings > System > Power > Cooling has a fan mode (Automatic, Quiet, Balanced, Performance or your own curve) on PCs whose fans can be controlled, and a "Fan now" row with the current temperature and speed (#283).
+- **Memory**: Settings > System > Power > Memory can turn compressed memory (zram) off, leave it automatic, or pick 25%, 50% or your own size (10 to 100% of RAM). It applies after a restart (#326).
+- **Sound**:
+  - The output you pick in the output switcher is remembered after a restart and when you plug it in again (#317).
+  - Headphones on Dell laptops with a combined jack no longer play on the speakers at the same time, and sound no longer stops (#387).
+- **Shortcuts**: in Settings > System > Keyboard > Physical keyboard > Keyboard shortcuts you can change, add a second key, turn off or reset any system shortcut. A key already in use asks first (#376).
+- **Windows**:
+  - Always on top from the window menu or with Win+Shift+T.
+  - Maximized windows resize when you switch the taskbar's auto hide (#387).
+- **Taskbar and panels** (#346):
+  - The clipboard history no longer takes focus from the open window.
+  - With a single bar, quick settings and notifications open over their icons.
+  - A new option makes the floating bar opaque while a window is maximized, in Settings > System > Taskbar, under Transparency and blur.
+- **Phone mode**: Settings > System > Device for Play Store > Apps has All apps, with a list of apps that keep seeing this PC. System apps and Google services always do (#351).
+- **Digital Wellbeing** is included with Google apps (the Google apps edition and the Google apps add-on).
+- **Touchpad**: tap and then drag to move windows or select text is on by default. You can turn it off in the touchpad settings.
+- **Touchpad**: the fold keys of the Lenovo Flex 5 no longer leave the touchpad off. The update turns the touchpad back on once (#357).
+- **Sleep**: closing the lid sleeps again when an app left a hidden virtual screen open (#351). The three finger swipe up opens Overview every time (#351).
+- **Graphics**:
+  - Chrome no longer flickers on older Intel graphics (Haswell, Broadwell) (#387).
+  - Vulkan apps report the real Vulkan version of the GPU, and Vulkan stays on for Intel and NVIDIA after boot (#378).
+  - PCs and virtual machines without 3D graphics draw the screen much faster (#358).
+  - Older GPUs without Vulkan use the right graphics path for apps that ask for it (#229).
+  - Screen recordings on NVIDIA cards with nouveau no longer get diagonal streaks. Kepler GPU stalls now write diagnostic lines to the logs (#340).
+- **Power button**: PCs whose firmware sends power button presses along with USB wake events no longer shut down or sleep by themselves (#381).
+- **Ethernet**: the Ethernet port on battery no longer stays without a link after the cable goes in (#389).
+- **Linux apps**:
+  - An app installed both as a package and as a Flatpak shows twice, with "(Flatpak)" on one of them and each with its own icon.
+  - A new container can have its own home folder, with your Android files in /mnt/android and the Linux home visible in Files.
+  - Arch Linux containers set up their package keys on the first start.
+- **Key mapper**: hold the fire button and move the mouse to aim and control recoil, like other emulators do. "Mouse clicks as touch" for games that ignore the mouse (PcKeyMapper #2, #383).
+- **Diagnostics**: logs include the Intel GPU error report after a GPU hang (#387).
+
 ### 20261215-1639
 
 - **Start**: Linux apps keep their own icons and names in Start and in All apps (#368). The Start menu opens smoothly with blur (#370).
