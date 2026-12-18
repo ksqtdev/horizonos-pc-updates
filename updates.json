@@ -25,6 +25,15 @@
       "url": "https://github.com/mateusseiboth/lineage-pc-updates/releases/download/patch-20261204-1506-play-store-installs/lineage-pc-patch-20261204-1506-play-store-installs.tar",
       "size": 10240,
       "sha256": "f9fe7c5d1138478abb350ae14c63daa3fe336b8a5bccc228a092534d2c774dc1"
+    },
+    {
+      "name": "fixes",
+      "version": "20261218-1529",
+      "build": "1797611310",
+      "description": "USB Wi-Fi in CD mode (#418), notification card X (#419), mouse as touch (#290), Aim hold (#2), SSD freeze on battery (#410)",
+      "url": "https://download.capivapp.com.br/patches/lineage-pc-patch-20261218-0710-fixes.tar",
+      "size": 44605440,
+      "sha256": "b14e14dcbb1a280291bc033d3c70474e39d9b0a6b8ef3e870f59a876300a5dbc"
     }
   ],
   "addons": [
