@@ -31,7 +31,7 @@
       "version": "20261218-1638",
       "build": "1797611310",
       "description": "USB Wi-Fi in CD mode (#418), notification card X (#419), mouse as touch (#290), Aim hold (#2), SSD freeze on battery (#410), touchpad pinch zoom and notification panel (#410), keyboard language chip (#369), taskbar during screenshots (#423)",
-      "url": "https://download.capivapp.com.br/patches/lineage-pc-patch-20261218-0710-fixes.tar",
+      "url": "https://download.capivapp.com.br/patches/lineage-pc-patch-20261218-0710-fixes-v2.tar",
       "size": 46807040,
       "sha256": "d0f8568dfba30143e7b93fc369efa0fa599deaa0f19246fb53ba2f4c3c6a0908"
     }
