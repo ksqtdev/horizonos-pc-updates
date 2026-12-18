@@ -35,6 +35,28 @@ same screen.
 
 ## Changelog
 
+### 20261218-0710
+
+- **Install ISO**: lineage-pc-combined-20261218-0710.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
+- **Linux apps**:
+  - New containers come with sound and graphics ready: PipeWire with the Pulse server, and Mesa for OpenGL, Vulkan and video. Older containers can add them from the Terminal.
+  - Apps opened from Start, the taskbar or Open with follow Android's VPN, like the ones started from the Terminal.
+  - A window opens on the screen it was launched from, and an app typed in the Terminal opens on the Terminal's screen.
+  - Dragging from a Linux app shows the app's icon.
+- **Intel**: hardware video decoding and encoding on older Intel GPUs (Sandy Bridge, Ivy Bridge, Haswell, Bay Trail).
+- **AMD**:
+  - Screen recording and video calls work on older AMD GPUs with VCE 2 (#279).
+  - PCs with two AMD GPUs draw and decode video on the GPU that drives the screen (#398).
+- **Touchpad**: the ALPS DualPoint pointer no longer shakes (#403), and taps work on the Dell Chromebook 11 3189 (#396).
+- **Sound**: Chromebooks with the RT5650 codec play sound (#395).
+- **Mouse**: wireless mouse receivers with media keys no longer go to sleep every few seconds on battery (#416).
+- **Live USB**: the live session starts the system of its own ISO when an older install is on another disk (#290).
+- **Bar**:
+  - With the single bar, a swipe down closes the notifications and quick settings panels (thanks, postadelmaga).
+  - The hidden top bar no longer shows a strip of its icons at the top edge.
+- **Diagnostics**: the logs carry per-thread CPU use and a short trace, to find what keeps a PC busy (#351).
+- **Translations**: Simplified Chinese across the system apps (thanks, zeroxsama).
+
 ### 20261217-1600
 
 - **Install ISO**: lineage-pc-combined-20261217-1600.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
