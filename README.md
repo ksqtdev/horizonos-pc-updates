@@ -35,6 +35,29 @@ same screen.
 
 ## Changelog
 
+### 20261218-1727
+
+- **Install ISO**: lineage-pc-combined-20261218-1727.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates
+- **Security**: Android security patch level 2026-12-01, with the December fixes from LineageOS.
+- **Lid**: closing the lid with a monitor connected moves the desktop to the monitor again, and PCs without a lid (desktops) keep every screen on (#279).
+- **CPU**: Intel and AMD processors get their microcode updates at boot (#422).
+- **Battery**:
+  - A MacBook Air with a worn battery shows 100% when it is full (#408).
+  - SSDs keep the power saving state their firmware gave them on battery (#410).
+- **Touchpad**: pinch to zoom starts at a natural finger distance (#410).
+- **Bar**:
+  - Changing the bar layout no longer asks for the PIN again.
+  - The panel of the single bar has the right height (#410).
+  - The keyboard language chip follows the selected language (#369).
+  - The network speed indicator takes the look of the clock and keeps its width.
+- **Notifications**: the close button of a pop-up notification stays while the pointer is over it (#419).
+- **Screenshots**: the taskbar stays in place while a screenshot or recording is set up (#423).
+- **USB Wi-Fi**: dongles that start as a driver CD switch to Wi-Fi more reliably (#418).
+- **Apps**: an app whose helper process fails to start no longer holds up every other app start.
+- **Key mapper**: fire and aim at the same time with the aim key held (#290).
+- **CapivaConnect**: file transfers show progress, completion and failure notifications.
+- **Memory**: Settings and dumpsys show each app's memory use by type again.
+
 ### 20261218-0710
 
 - **Install ISO**: lineage-pc-combined-20261218-0710.iso, also at https://download.capivapp.com.br/ISO/lineageos-pc-latest.iso. For Google apps, install the Google apps add-on during setup or later from System updates > Add-ons.
