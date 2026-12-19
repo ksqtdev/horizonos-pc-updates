@@ -56,7 +56,7 @@ same screen.
 - **Apps**: an app whose helper process fails to start no longer holds up every other app start.
 - **Key mapper**: fire and aim at the same time with the aim key held (#290).
 - **CapivaConnect**: file transfers show progress, completion and failure notifications.
-- **Memory**: Settings and dumpsys show each app's memory use by type again.
+- **Memory**: dumpsys meminfo shows each app's Java and native memory again, instead of counting it as unknown.
 
 ### 20261218-0710
 
