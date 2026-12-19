@@ -45,6 +45,7 @@ same screen.
   - A MacBook Air with a worn battery shows 100% when it is full (#408).
   - SSDs keep the power saving state their firmware gave them on battery (#410).
 - **Touchpad**: pinch to zoom starts at a natural finger distance (#410).
+- **Tablet mode**: folding a convertible turns on tablet mode from the first fold after each start, with the on-screen keyboard (#414).
 - **Bar**:
   - Changing the bar layout no longer asks for the PIN again.
   - The panel of the single bar has the right height (#410).
