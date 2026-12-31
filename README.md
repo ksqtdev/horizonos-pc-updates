@@ -1,39 +1,58 @@
 # HorizonOS for ETAs: updates / LineageOS for PCs
 
-This repository is where an installed LineageOS for PCs finds its updates. The **System updates** app
-(Settings > System > System update) reads `updates.json` from here, compares it with the system that is
-running, and offers what is newer.
+Bu depo, kurulu bir LineageOS for PCs sisteminin güncellemelerini bulduğu yerdir. 
+Sistem Güncellemeleri uygulaması (Ayarlar > Sistem > Sistem Güncellemesi), buradaki updates.json dosyasını okur, 
+çalışan sistemle karşılaştırır ve daha yeni bir sürüm varsa kullanıcıya sunar.
 
-## How updating works
+## GÜNCELLEME SİSTEMİ NASIL ÇALIŞIR?
 
-There are two kinds of download, both a single `.tar` file signed by the project:
+İki tür indirme vardır. Her ikisi de proje tarafından imzalanmış tek bir .tar dosyasıdır.
 
-- **Updates** replace the whole system, its kernel and its boot files. They are published on SourceForge
-  ([capivaos/OTA](https://sourceforge.net/projects/capivaos/files/OTA/)), one file per edition: with Google
-  services (`gapps`) or with microG (`microg`).
-- **Patches** are small fixes for one specific version, usually for a reported issue. They are published as
-  releases of this repository. A patch only applies to the version it was made for, and an update removes
-  all patches (their fixes are part of the next version).
+Güncellemeler (Updates): Sistemin tamamını, çekirdeğini (kernel) ve önyükleme dosyalarını değiştirir. 
+updates.json dosyasında belirlenmiş güncelleme bağlantılarına göre güncelleme paketi indirilir.
+
+Yamalar (Patches): Belirli bir sürüme yönelik küçük düzeltmelerdir. 
+Genellikle bildirilen sorunları çözmek amacıyla hazırlanır ve bu deponun Releases bölümünde paylaşılır. 
+Bir yama yalnızca hazırlandığı sürüme uygulanabilir. Yeni bir güncelleme yüklendiğinde tüm yamalar kaldırılır; 
+çünkü yama düzeltmeleri yeni sürüme zaten dâhil edilmiş olur.
 
 To update:
 
-1. Open **Settings > System > System update** (or the **System updates** app).
-2. Tap **Check for updates**. The app downloads the file and checks its size and checksum. You can also
-   download the file yourself and use **Install from a file**.
-3. The app checks the file's signature, then prepares the new system next to the current one. Your apps,
-   files and accounts are not touched.
-4. Restart. While the computer starts, a screen with the capybara says the system is being updated. This
-   takes a few seconds.
+1.Ayarlar > Sistem > Sistem Güncellemesi bölümünü veya Sistem Güncellemeleri uygulamasını açın.
 
-If something goes wrong after an update, pick **previous system** in the boot menu (under the LineageOS
-entry's more options): it starts the version you had before, with its own kernel. The previous version is
-kept until the next update.
+2.Güncellemeleri kontrol et seçeneğine dokunun. Uygulama güncelleme dosyasını indirir ve dosyanın boyutunu ve 
+sağlama toplamını (checksum) kontrol eder. İsterseniz dosyayı kendiniz indirip Dosyadan yükle (Install from a file) seçeneğini de kullanabilirsiniz.
 
-A patch is applied the same way (Patches > Apply a patch, or Check for updates). If any patch fails to load
-at boot, none of them is used and the system starts as it was, without them. Patches can be removed from the
-same screen.
+3.Uygulama dosyanın dijital imzasını kontrol eder ve ardından yeni sistemi mevcut sistemin yanına hazırlar. 
+Uygulamalarınıza, dosyalarınıza ve hesaplarınıza dokunulmaz.
 
-## Changelog
+4.Bilgisayarı yeniden başlatın. Bilgisayar açılırken ekranda kapibara bulunan ve sistemin 
+güncellendiğini gösteren bir ekran belirir. Bu işlem birkaç saniye sürer.
+
+Güncellemeden sonra sistem düzgün çalışmazsa önyükleme menüsünden (boot menu), 
+HorizonOS girişinin altındaki diğer seçenekler bölümünden Önceki sistem 
+(Previous system) seçeneğini seçebilirsiniz.
+
+## Değişiklikler
+
+### 20270101
+
+## Genel & Sistem
+- **LineageOS 24 Güncellemesi**: Sistem tabanı 20261216-1607 tarihli kaynağa geçirildi, [daha fazla bilgi için:](https://github.com/mateusseiboth/lineage-pc-updates)
+- **Optik Dokunmatik desteği**: Pardus ETAP kaynak kodlarından alınmış ve Android için çalışabilir hale getirilmiş, Optik dokunmatikli ekranlar için dokunmatik sürücüsü.
+- **HorizonOS Güncelleyici**: HorizonOS Updates kütüphanesinden alınan verilerle sistemi güncelleyebileceğiniz, eklentiler kurabileceğiniz, yamalar uygulayabileceğiniz ve başlangıç ayarlarını değiştirebileceğiniz sistem uygulaması.
+- **Dil çevirileri**: Arayüz için Türkçe dil çevirisi yaygınlaştırıldı, %45 Tamamlandı.
+- **Sistem sesleri**: Sistem ve zil sesleri HorizonOS için güncellendi.
+- **Tablet modu**: Ekran klavyesi ve sistem arayüzünün daha kompakt bir hale alması için Tablet modunu etkinleştirebilirsiniz.
+## Görsel Efektler & Arayüz
+- **HorizonOS Banner**: Cihaz hakkında sayfasında HorizonOS, cihaz adı ve Android sürümünün yazıldığı modern bir banner.
+- **Görev çubuğu**: Görev çubuğu artık istediğiniz şekilde kişiselleştirilebiliyor.
+- **Uygulamalar listesi düzeni**: Uygulamaları artık klasörlere göre, harflere göre yada yatay bir şekilde kategorilere ayrılmış biçimde görebilirsiniz.
+## Uygulamalar
+- **Techland Kalem** Ekran üzerinde veya beyaz tahta üzerinde çizim yapabildiğiniz, açık kaynaklı DrawAnywhere'nin Türkçe dile uyumlu hale getirilmiş ve HorizonOS için uyumlaştırılmış bir kalem uygulaması.
+- **Aurora Store** Açık kaynaklı, Google Play & GMS kütüphanesine erişebilen Google Play store alternatifi.
+## Diğer
+- **GPU iyileştirmeleri**: Chrome ve benzeri uygulamalarda cihazın yavaşlaması için ufak iyileştirmeler yapıldı.
 
 ### 20261219
 
@@ -114,6 +133,11 @@ updates this list.
 replaces its entry in `addons`. The package format is described in the device tree,
 [`docs/UPDATES.md`](https://github.com/mateusseiboth/android_device_pc_x86_64/blob/lineage-24.0/docs/UPDATES.md).
 Add each published version to the changelog above.
+
+## Menşename
+LineageOS 24.0 PC (CapivaOS)'ü açık kaynaklı ve Modifiye hale getirdikleri için mateusseiboth ve ekibine Techland Foundation tarafından teşekkürlerimizi sunarız.
+HorizonOS, baştan (AOSP) başlanmış bir Android kostümü değildir, sistemin genel tabanı ve sürücüleri CapivaOS'tur ve bunun aksi iddia edilemez.
+Dokunmatik sürücüleri için TÜBİTAK'a teşekkür eder ve saygılarımızı sunarız.
 
 ## License
 
